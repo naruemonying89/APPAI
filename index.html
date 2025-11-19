@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flower Classifier — ธีมสีชมพู</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+<header class="header">
+<h1>Flower Classifier</h1>
+<p class="subtitle">อัปโหลดรูปดอกไม้เพื่อแยกประเภท — ธีมสีชมพู 🌸</p>
+</header>
+
+
+<section class="card">
+<div class="frame">
+<img id="preview" alt="Image preview" src="" />
+<div id="placeholder" class="placeholder">ไม่มีรูป — กด Browse เพื่อเลือกภาพ</div>
+</div>
+
+
+<div class="controls">
+<label class="btn">
+Browse
+<input id="file-input" type="file" accept="image/*" hidden>
+</label>
+<button id="predict-btn" class="btn primary" disabled>Predict</button>
+</div>
+
+
+<div id="predictions" class="predictions">
+<!-- prediction rows will be inserted here -->
+</div>
+
+
+<footer class="footer-note">หมายเหตุ: เปลี่ยนค่า <code>MODEL_URL</code> ในไฟล์ app.js ให้เป็น URL โมเดลของคุณ</footer>
+</section>
+</main>
+
+
+<!-- Load TensorFlow.js and Teachable Machine image library -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.12.0/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8/dist/teachablemachine-image.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
